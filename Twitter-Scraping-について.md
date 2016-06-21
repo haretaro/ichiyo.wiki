@@ -9,6 +9,7 @@
 デフォルトではFirefoxですが、Chromeでも動かせます。
 
 Chromeを使用する場合には下記URLよりwebdriverファイルをDLする必要があります。
+
 [Chrome webdriver](https://sites.google.com/a/chromium.org/chromedriver/downloads)
 
 使用するOSに応じてDLするファイルが異なります。
