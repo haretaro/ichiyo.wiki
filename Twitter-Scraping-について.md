@@ -6,9 +6,11 @@
 主にbeautifulsoupとseleniumを入れれば動くはずです。
 足りない場合は適宜インストールしてください。
 
-`pip install beautifulsoup4
-pip install selenium`
+実行方法はpythonプログラムと同様です。
+保存したフォルダに移動してpython TwitterScraping.pyです。
 
+--helpコマンドで確認できますが、word、開始日、終了日が引数に必要です。
+> python TwitterScraping.py word 2016-04-03 2016-04-04
 
 
 ***
