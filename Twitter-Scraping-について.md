@@ -9,12 +9,16 @@
 デフォルトではFirefoxですが、Chromeでも動かせます。
 
 Chromeを使用する場合には下記URLよりwebdriverファイルをDLする必要があります。
-
 [Chrome webdriver](https://sites.google.com/a/chromium.org/chromedriver/downloads)
+
+使用するOSに応じてDLするファイルが異なります。
 
 1. URLより、Latest Release のChromeDriverをDLする
 2. 解凍してTwitterScraping.pyと同じフォルダにいれる
 3. TwitterScraping.py にコマンド -b Chrome もしくは、-b chrome を指定して実行する
+
+環境
+Linux15.10 64bit python2 ChromeDriver2.9
 
 ***
 
