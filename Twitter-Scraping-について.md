@@ -2,6 +2,15 @@
 
 解説を加えたいです。
 
+## 使用方法
+主にbeautifulsoupとseleniumを入れれば動くはずです。
+足りない場合は適宜インストールしてください。
+
+`pip install beautifulsoup4
+pip install selenium`
+
+
+
 ***
 
 ## TwitterScraping.pyをChromeで動かす方法
