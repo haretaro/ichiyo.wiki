@@ -17,8 +17,8 @@ Chromeを使用する場合には下記URLよりwebdriverファイルをDLする
 2. 解凍してTwitterScraping.pyと同じフォルダにいれる
 3. TwitterScraping.py にコマンド -b Chrome もしくは、-b chrome を指定して実行する
 
-環境
-Linux15.10 64bit python2 ChromeDriver2.9
+確認環境
+Linux15.10 64bit python2 ChromeDriver2.22 Chrome 50.0.2661.86
 
 ***
 
